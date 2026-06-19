@@ -1,0 +1,6 @@
+1.como iniciar um repositório:
+(mkdir nomedorepositório)
+2.como mexer no prompt da maquina
+3.como acessar o terminal do vscode
+4.como abrir um repositório no vscode
+5.como definir meu email e nome globalmente
